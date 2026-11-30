@@ -1,0 +1,6 @@
+streamlit>=1.40.0
+pandas
+tiktoken
+nltk
+google-genai
+matplotlib
